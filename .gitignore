@@ -1,0 +1,5 @@
+venv/
+dataset/
+test/
+*.keras
+__pycache__/

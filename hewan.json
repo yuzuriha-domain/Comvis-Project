@@ -1,0 +1,20 @@
+{
+  "cat": {
+    "nama_latin": "Felis catus",
+    "deskripsi": "Kucing adalah mamalia karnivora yang sering dipelihara manusia.",
+    "habitat": "Lingkungan rumah",
+    "makanan": "Daging dan ikan"
+  },
+  "dog": {
+    "nama_latin": "Canis lupus familiaris",
+    "deskripsi": "Anjing adalah hewan domestik yang dikenal setia.",
+    "habitat": "Rumah dan lingkungan manusia",
+    "makanan": "Daging"
+  },
+  "cow": {
+    "nama_latin": "Bos taurus",
+    "deskripsi": "Sapi adalah hewan ternak penghasil susu dan daging.",
+    "habitat": "Peternakan",
+    "makanan": "Rumput"
+  }
+}
