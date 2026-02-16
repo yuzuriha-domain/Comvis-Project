@@ -16,5 +16,11 @@
     "deskripsi": "Sapi adalah hewan ternak penghasil susu dan daging.",
     "habitat": "Peternakan",
     "makanan": "Rumput"
+  },
+  "goat": {
+    "nama_latin": "Capra aegagrus hircus",
+    "deskripsi": "Kambing adalah hewan ternak yang sering dipelihara untuk susu dan dagingnya.",
+    "habitat": "Peternakan",
+    "makanan": "Rumput dan daun"
   }
 }

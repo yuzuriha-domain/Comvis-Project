@@ -22,4 +22,5 @@ python predict.py
 
 ## Note
 
-Dataset and trained model are not included in this repository.
+Dataset and trained model are not included in this repository.<br>
+Untuk scan gambar harap ganti file di bagian predic.py
